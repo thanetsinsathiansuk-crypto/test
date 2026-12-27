@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="whitemode"
+version="${mod_version}"
+displayName="White Mode"
+description='''White mode after death, with a 3D glass sword.'''
+
+[[mixins]]
+config="whitemode.mixins.json"
+
+[[dependencies.whitemode]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.whitemode]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
